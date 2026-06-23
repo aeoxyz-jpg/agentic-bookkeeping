@@ -1,0 +1,5 @@
+date,amount,payee,account,category,business_use_pct,direction
+2025-01-08,142.50,Meta Ads,Business Checking,Advertising,100,outflow
+2025-02-12,89.00,Google Ads,Business Checking,Advertising,100,outflow
+2025-03-05,180.00,LinkedIn Ads,Business Checking,Advertising,100,outflow
+2025-04-20,75.25,Community Paper Ad,Business Checking,Advertising,100,outflow

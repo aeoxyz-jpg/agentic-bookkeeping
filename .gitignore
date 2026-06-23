@@ -1,0 +1,10 @@
+.worktrees/
+.superpowers/
+node_modules
+outputs/
+data/
+dataset/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.DS_Store

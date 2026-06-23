@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic Bookkeeping"
+  short_description: "IRS-grounded Schedule C bookkeeping for CPA handoff."
+  default_prompt: "Use $agentic-bookkeeping to organize my Schedule C bookkeeping into a CPA-ready package."

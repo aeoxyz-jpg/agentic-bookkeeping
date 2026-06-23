@@ -1,0 +1,15 @@
+{
+  "name": "agentic-bookkeeping",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agentic Schedule C bookkeeping skill for US sole proprietors / single-member LLCs: ingests a tax-project folder, classifies transactions, validates fail-closed, and emits a CPA handoff package.",
+  "license": "Apache-2.0",
+  "author": "Nikko & Co LLC",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs tests/skill/*.test.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
